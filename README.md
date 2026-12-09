@@ -39,19 +39,19 @@ sleeeeep 把这些一次性立好，并且把「不该在无人时做的事」�
 **DSH**
 
 ```sh
-git clone https://github.com/Yue-bin/sleeeeep ~/.dsh/skills/sleeeeep
+git clone https://github.com/Yue-bin/sleeeeep-skill ~/.dsh/skills/sleeeeep
 ```
 
 **Claude Code**
 
 ```sh
-git clone https://github.com/Yue-bin/sleeeeep ~/.claude/skills/sleeeeep
+git clone https://github.com/Yue-bin/sleeeeep-skill ~/.claude/skills/sleeeeep
 ```
 
 **通用位置**（按 `SKILL.md` 约定的 agent 常用安装点；不确定你的 agent 认不认，查它的文档）
 
 ```sh
-git clone https://github.com/Yue-bin/sleeeeep ~/.agents/skills/sleeeeep
+git clone https://github.com/Yue-bin/sleeeeep-skill ~/.agents/skills/sleeeeep
 ```
 
 更新：进目录 `git pull` 即可。卸载：删掉整个 `sleeeeep` 目录；运行产物在目标项目的 `.sleeeeep/` 下，想留就先备份。
