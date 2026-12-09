@@ -1,0 +1,7 @@
+# 运行时产物：skill 在哪个项目里跑，计划与报告就落在哪个项目的 .sleeeeep/
+.sleeeeep/
+
+# 本机测试用的项目级 skill 挂载点，不属于仓库内容
+.dsh/
+
+.DS_Store
