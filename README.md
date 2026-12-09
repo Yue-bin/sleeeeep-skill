@@ -65,6 +65,8 @@ git clone https://github.com/Yue-bin/sleeeeep-skill ~/.agents/skills/sleeeeep
 
 ## 许可
 
-[Star And Thank Author License (SATA) 2.1](LICENSE) —— 就是 MIT，加一段明确写着「不算条件」的邀请：用了的话，去点个 star，或者在心里谢谢作者。协议本体出自 [klarkxy](https://github.com/klarkxy/dsh-plugins)。
+[Star And Thank Author License (SATA)](LICENSE) —— 就是 MIT，加一段明确写着「不算条件」的邀请：用了的话，去点个 star，或者在心里谢谢作者。
+
+协议出自 [zTrix/sata-license](https://github.com/zTrix/sata-license)（2014 年提出，官方文本 2.0）。本仓库这份是 [klarkxy](https://github.com/klarkxy/dsh-plugins) 的改写版：它把「求 star」那段明确成「邀请，不是条件」——我们就喜欢这个措辞，所以留着。
 
 彩蛋：为什么是五个 e —— 真困了的人分不清自己按了几个。
